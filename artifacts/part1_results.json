@@ -1,0 +1,244 @@
+{
+  "hardware": {
+    "platform": "macOS-15.7.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "Apple M3 Pro",
+    "torch_version": "2.10.0",
+    "device": "mps",
+    "mps_available": "True"
+  },
+  "target_accuracy": 0.97,
+  "results": [
+    {
+      "config": {
+        "name": "MLP Adam bs=256",
+        "model_kind": "mlp",
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 1.2744444160052808,
+          "train_loss": 0.2710962117234866,
+          "test_loss": 0.12049054164886475,
+          "test_accuracy": 0.9625
+        },
+        {
+          "epoch": 2,
+          "elapsed_seconds": 2.2921394580043852,
+          "train_loss": 0.09453927260835965,
+          "test_loss": 0.08311103405952454,
+          "test_accuracy": 0.9747
+        }
+      ],
+      "time_to_target_seconds": 2.2921394580043852,
+      "reached_target": true,
+      "final_test_accuracy": 0.9747,
+      "final_elapsed_seconds": 2.2921394580043852,
+      "single_image_latency_ms": 0.32197950349655,
+      "batch_1024_latency_ms": 1.0459164914209396,
+      "parameters": 535818
+    },
+    {
+      "config": {
+        "name": "CNN Adam bs=256",
+        "model_kind": "cnn",
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.5996401670126943,
+          "train_loss": 0.21077939491271971,
+          "test_loss": 0.05807999311089516,
+          "test_accuracy": 0.981
+        }
+      ],
+      "time_to_target_seconds": 3.5996401670126943,
+      "reached_target": true,
+      "final_test_accuracy": 0.981,
+      "final_elapsed_seconds": 3.5996401670126943,
+      "single_image_latency_ms": 0.38485400000354275,
+      "batch_1024_latency_ms": 12.141208004322834,
+      "parameters": 421642
+    },
+    {
+      "config": {
+        "name": "CNN+BatchNorm Adam bs=512",
+        "model_kind": "cnn_bn",
+        "batch_size": 512,
+        "learning_rate": 0.001,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 4.006507957994472,
+          "train_loss": 0.21852656735579173,
+          "test_loss": 0.05832802157402039,
+          "test_accuracy": 0.9817
+        }
+      ],
+      "time_to_target_seconds": 4.006507957994472,
+      "reached_target": true,
+      "final_test_accuracy": 0.9817,
+      "final_elapsed_seconds": 4.006507957994472,
+      "single_image_latency_ms": 0.5379789945436642,
+      "batch_1024_latency_ms": 14.746249995368998,
+      "parameters": 421834
+    },
+    {
+      "config": {
+        "name": "CNN Adam bs=128",
+        "model_kind": "cnn",
+        "batch_size": 128,
+        "learning_rate": 0.001,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.4943777500011493,
+          "train_loss": 0.17587754066586495,
+          "test_loss": 0.0462639458656311,
+          "test_accuracy": 0.9842
+        }
+      ],
+      "time_to_target_seconds": 3.4943777500011493,
+      "reached_target": true,
+      "final_test_accuracy": 0.9842,
+      "final_elapsed_seconds": 3.4943777500011493,
+      "single_image_latency_ms": 0.5475834987009875,
+      "batch_1024_latency_ms": 13.38839549862314,
+      "parameters": 421642
+    },
+    {
+      "config": {
+        "name": "CNN Adam bs=512",
+        "model_kind": "cnn",
+        "batch_size": 512,
+        "learning_rate": 0.001,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.0891088749922346,
+          "train_loss": 0.3381015969276428,
+          "test_loss": 0.0957902182340622,
+          "test_accuracy": 0.9731
+        }
+      ],
+      "time_to_target_seconds": 3.0891088749922346,
+      "reached_target": true,
+      "final_test_accuracy": 0.9731,
+      "final_elapsed_seconds": 3.0891088749922346,
+      "single_image_latency_ms": 0.3823749939328991,
+      "batch_1024_latency_ms": 12.685084002441727,
+      "parameters": 421642
+    },
+    {
+      "config": {
+        "name": "CNN Adam lr=5e-4",
+        "model_kind": "cnn",
+        "batch_size": 256,
+        "learning_rate": 0.0005,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.2206040419987403,
+          "train_loss": 0.2920353962937991,
+          "test_loss": 0.08355328968763351,
+          "test_accuracy": 0.976
+        }
+      ],
+      "time_to_target_seconds": 3.2206040419987403,
+      "reached_target": true,
+      "final_test_accuracy": 0.976,
+      "final_elapsed_seconds": 3.2206040419987403,
+      "single_image_latency_ms": 0.4939794962410815,
+      "batch_1024_latency_ms": 12.758978999045212,
+      "parameters": 421642
+    },
+    {
+      "config": {
+        "name": "CNN Adam lr=2e-3",
+        "model_kind": "cnn",
+        "batch_size": 256,
+        "learning_rate": 0.002,
+        "max_epochs": 4,
+        "optimizer_kind": "adam",
+        "momentum": 0.9,
+        "use_one_cycle": false
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.2003271249996033,
+          "train_loss": 0.15843454397718112,
+          "test_loss": 0.0548538272023201,
+          "test_accuracy": 0.9839
+        }
+      ],
+      "time_to_target_seconds": 3.2003271249996033,
+      "reached_target": true,
+      "final_test_accuracy": 0.9839,
+      "final_elapsed_seconds": 3.2003271249996033,
+      "single_image_latency_ms": 0.434895497164689,
+      "batch_1024_latency_ms": 13.180749498133082,
+      "parameters": 421642
+    },
+    {
+      "config": {
+        "name": "CNN SGD+OneCycle",
+        "model_kind": "cnn",
+        "batch_size": 256,
+        "learning_rate": 0.3,
+        "max_epochs": 4,
+        "optimizer_kind": "sgd",
+        "momentum": 0.9,
+        "use_one_cycle": true
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "elapsed_seconds": 3.2303501249989495,
+          "train_loss": 0.3545211928208669,
+          "test_loss": 0.05939280136227608,
+          "test_accuracy": 0.9807
+        }
+      ],
+      "time_to_target_seconds": 3.2303501249989495,
+      "reached_target": true,
+      "final_test_accuracy": 0.9807,
+      "final_elapsed_seconds": 3.2303501249989495,
+      "single_image_latency_ms": 0.4602704939316027,
+      "batch_1024_latency_ms": 14.087020994338673,
+      "parameters": 421642
+    }
+  ]
+}
